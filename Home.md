@@ -1,9 +1,4 @@
-Welcome to the hotel-reservation wiki!
 
-  
-  
-  
-  
   
 СЕМЕСТРИАЛЕН ПРОЕКТ  
 
